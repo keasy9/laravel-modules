@@ -1,0 +1,7 @@
+<?php
+declare(strict_types=1);
+
+use Illuminate\Support\Facades\Route;
+use {{ namespace }}\{{ moduleName }}\Http\Controllers;
+
+// Route::get('/{{ moduleName }}/', [Controllers\ExampleController::class, 'example'])->name('example');

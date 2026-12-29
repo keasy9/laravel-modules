@@ -1,0 +1,11 @@
+<?php
+declare(strict_types=1);
+
+namespace {{ namespace }}\{{ moduleName }}\Providers;
+
+use Keasy9\LaravelModules\Providers\BaseModuleProvider;
+
+class ModuleServiceProvider extends BaseModuleProvider
+{
+
+}

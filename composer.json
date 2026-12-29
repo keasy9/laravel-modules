@@ -1,0 +1,54 @@
+{
+    "name": "keasy9/laravel-modules",
+    "description": "Modular structure for Laravel applications: automatic module discovery, convention-based module providers and module-aware make commands.",
+    "keywords": [
+        "laravel",
+        "modules",
+        "modular",
+        "architecture"
+    ],
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "keasy9"
+        }
+    ],
+    "require": {
+        "php": "^8.5",
+        "laravel/framework": "^13.0"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.22",
+        "orchestra/testbench": "^11.0",
+        "phpunit/phpunit": "^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Keasy9\\LaravelModules\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Keasy9\\LaravelModules\\Providers\\ModulesServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "autoload-dev": {
+        "psr-4": {
+            "Keasy9\\LaravelModules\\Tests\\": "tests/",
+            "Modules\\": "tests/Fixtures/Modules/",
+            "Custom\\Modules\\": "tests/Fixtures/CustomModules/",
+            "App\\": "tests/Fixtures/App/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit -c phpunit.xml.dist"
+    }
+}
